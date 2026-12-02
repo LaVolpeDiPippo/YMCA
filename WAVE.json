@@ -1,0 +1,9 @@
+{
+  "wave": 15,
+  "channel": "release/stage38-main",
+  "commit": "9712f03",
+  "date": "2026-11-29",
+  "runtime_exe": "RAZDA4A_XEN.exe",
+  "launcher_exe": "RAZDA4A XEN Launcher.exe",
+  "notes": "Wave 15 (Stage 3.8+ Telemetry-Driven P0-P2): Deferred::drop upload pool fix (-95.7% median WDDM allocs) + 128-bit FreshTable & TemplateTable SRV reuse + batched mirror_title_from_listed + RDNA 4 ARX CARD_COMPARE + batched XMemMapPhysicalPagesScatter + O(1) 10-bit XMA Huffman VLC + 120-column telemetry Source-only follow-up: 2Q fault-page recycling capped at 2,048 active pages, adaptive 16/32 MiB texture-read scratch, 4 ms budgeted idle-texture reclaim, and optional conservative 16 GB host preset. No runtime or launcher binary rebuilt in this change."
+}
